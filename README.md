@@ -72,8 +72,8 @@ Read the input image in color mode.
 ##  Program
 
 ### Developed By:
-**Name:** Sairam V
-### Register No: 212225230237
+**Name:** KARTHIKEYAN A
+### Register No: 212225230131
 
 ```c
 # Import 
